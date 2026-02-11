@@ -1,0 +1,154 @@
+/* Resetando o padding e margin para garantir consistência */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Alteração da fonte do body */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    min-height: 100vh; /* Altura mínima igual à altura da janela */
+    display: flex;
+    flex-direction: column; /* Configura o layout como flexbox em coluna */
+}
+
+/* O conteúdo principal ocupa o espaço restante */
+main {
+    flex: 1; /* Faz o conteúdo principal ocupar o espaço disponível */
+}
+
+/* Estilo para o header */
+header {
+    background-color: #0d6efd; /* Azul escuro */
+    color: white;
+    padding: 10px 0;
+}
+
+header h1 {
+    font-size: 1.8em; /* Tamanho do título */
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Estilo para a navegação */
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* Exibe os itens do menu em linha */
+}
+
+header nav ul li {
+    margin: 0 10px; /* Espaçamento entre os itens do menu */
+}
+
+/* Estilo para os links do menu */
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 8px 15px; /* Padding para os botões */
+    border-radius: 5px; /* Bordas arredondadas */
+    transition: all 0.3s ease; /* Transição suave */
+}
+
+header nav ul li a:hover {
+    color: #f8f9fa; /* Cor clara ao passar o mouse */
+    background-color: rgba(255, 255, 255, 0.2); /* Fundo suave com transparência */
+    border-radius: 5px; /* Bordas arredondadas no efeito de fundo */
+}
+
+nav {
+    margin-top: 10px;
+}
+
+/* Estilo para o mapa */
+.map-section {
+    width: 45%; /* Ocupa 45% da largura da página */
+    height: 90%; /* Ocupa 90% da altura da página */
+    margin-left: 2%; /* Pequena margem à esquerda */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+iframe {
+    border-radius: 15px; /* Bordas arredondadas */
+    border: 0;
+    width: 100%; /* Ocupa toda a largura da seção */
+    height: 100%; /* Ocupa toda a altura da seção */
+}
+
+.map-container {
+    width: 100%;
+    height: 400px; /* Altura fixa para o mapa */
+    border-radius: 15px; /* Bordas arredondadas */
+    overflow: hidden; /* Garante que o conteúdo respeite as bordas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra para destaque */
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Estilo para o formulário */
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px; /* Bordas arredondadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra para destaque */
+}
+
+form .form-label {
+    font-weight: bold;
+}
+
+form .form-control {
+    margin-bottom: 15px;
+}
+
+form button {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #0b5ed7;
+}
+
+/* Estilo para o footer */
+footer {
+    background-color: #0d6efd;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    width: 100%;
+}
+
+/* Estilo para o link de navegação */
+.nav-link {
+    color: white !important;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .nav-link {
+        font-size: 1em;
+    }
+
+    .map-section {
+        width: 90%; /* Reduz a largura em dispositivos menores */
+        height: 80%; /* Ajusta a altura em dispositivos menores */
+        margin-left: 0; /* Remove a margem à esquerda */
+    }
+}

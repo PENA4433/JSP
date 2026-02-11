@@ -1,0 +1,89 @@
+/* Resetando o padding e margin para garantir consistência */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Alteração da fonte do body */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Garante que o body ocupa toda a altura da tela */
+}
+
+/* Estilo para o header */
+header {
+    background-color: #0d6efd; /* Azul escuro */
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+header h1 {
+    font-size: 3em; /* Aumentei o tamanho da fonte */
+    font-weight: 600; /* Fonte mais ousada */
+    letter-spacing: 2px; /* Espaçamento das letras */
+    margin-bottom: 10px;
+}
+
+/* Estilo para a navegação do header */
+header nav {
+    margin-top: 20px;
+}
+
+header nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    text-transform: uppercase; /* Letras maiúsculas */
+    position: relative;
+    padding: 5px 0; /* Pequeno padding para o efeito de fundo */
+    transition: color 0.3s ease, background-color 0.3s ease; /* Transição suave */
+}
+
+header nav ul li a:hover {
+    color: #f8f9fa; /* Cor clara ao passar o mouse */
+    background-color: rgba(255, 255, 255, 0.2); /* Fundo suave com transparência */
+    border-radius: 5px; /* Bordas arredondadas no efeito de fundo */
+}
+
+/* Estilo para o conteúdo principal */
+main {
+    flex-grow: 1; /* Ocupa todo o espaço disponível */
+}
+
+/* Estilo para o footer */
+footer {
+    background-color: #0d6efd;
+    color: white; /* Adicionado cor do texto para melhor visibilidade */
+    text-align: center; /* Centralizado o texto */
+    padding: 10px 0; /* Adicionado padding para melhor espaçamento */
+    margin-top: 20px; /* Empurra o footer para o final da tela */
+    position: relative;
+}
+
+/* Estilo para o link de navegação */
+.nav-link {
+    color: white !important;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .nav-link {
+        font-size: 1em;
+    }
+}

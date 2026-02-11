@@ -1,0 +1,162 @@
+/* Resetando o padding e margin para garantir consistência */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Alteração da fonte do body */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh; /* Altura mínima de 100% da viewport */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Estilo para o header */
+header {
+    background-color: #0d6efd; /* Azul escuro */
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+header h1 {
+    font-size: 3em; /* Aumentei o tamanho da fonte */
+    font-weight: 600; /* Fonte mais ousada */
+    letter-spacing: 2px; /* Espaçamento das letras */
+    margin-bottom: 10px;
+}
+
+/* Estilo para a navegação do header */
+header nav {
+    margin-top: 20px;
+}
+
+header nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    text-transform: uppercase; /* Letras maiúsculas */
+    position: relative;
+    padding: 5px 0; /* Pequeno padding para o efeito de fundo */
+    transition: color 0.3s ease, background-color 0.3s ease; /* Transição suave */
+}
+
+header nav ul li a:hover {
+    color: #f8f9fa; /* Cor clara ao passar o mouse */
+    background-color: rgba(255, 255, 255, 0.2); /* Fundo suave com transparência */
+    border-radius: 5px; /* Bordas arredondadas no efeito de fundo */
+}
+
+/* Estilo para o footer */
+footer {
+    background-color: #0d6efd; /* Azul escuro */
+    color: white;
+    position: absolute; /* Define o footer como absoluto */
+    bottom: 0; /* Posiciona o footer no fundo */
+    width: 100%; /* Garante que o footer ocupe toda a largura */
+    text-align: center;
+    padding: 10px 0; /* Padding para espaçamento interno */
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Estilo para o link de navegação */
+.nav-link {
+    color: white !important;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .nav-link {
+        font-size: 1em;
+    }
+}
+
+/* Estilo para a seção principal */
+section {
+    background-color: #0d6efd; /* Azul escuro - CORREÇÃO: Garante que é exatamente a mesma cor do header */
+    padding: 50px;
+    border-radius: 10px;
+    width: 50%;
+    margin: 100px auto 0; /* Centraliza a seção horizontalmente */
+    color: white; /* Cor do texto dentro da seção */
+    text-align: center;
+}
+
+h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* Botões de escolha */
+.options {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.btn {
+    text-decoration: none;
+    background-color: white; /* Branco */
+    color: #0d6efd; /* Azul escuro */
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #e0e0e0; /* Cinza claro ao passar o mouse */
+    color: #0d6efd;
+    transform: scale(1.05);
+}
+
+/* Garante que o conteúdo principal empurre o footer para o fundo */
+main {
+    flex: 1; /* Faz o conteúdo principal ocupar o espaço disponível */
+}
+
+/* Estilo para o formulário de pesquisa */
+form .form-label {
+    font-weight: bold;
+    color: #0d6efd; /* Azul escuro */
+}
+
+form .form-control {
+    border: 1px solid #0d6efd; /* Borda azul */
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 1em;
+}
+
+form .btn {
+    font-size: 1em;
+    padding: 8px 10px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+form .btn:hover {
+    background-color: #084298; /* Azul mais escuro ao passar o mouse */
+}
